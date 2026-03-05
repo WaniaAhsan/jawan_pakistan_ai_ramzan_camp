@@ -1,0 +1,68 @@
+Assignment NO:4
+Question 1: Zero-Shot Prompting
+Prompt:
+Read the following review and decide if it is Positive or Negative.
+Review: "The food was delicious, the service was fast, and the staff was very friendly."
+AI Response:
+Positive
+The review mentions good food, fast service, and friendly staff, which shows satisfaction.
+________________________________________
+Question 2: One-Shot Prompting
+Prompt:
+Convert names from "First Name Last Name" format to "Last Name, First Name".
+Example:
+Hassan Alvi →Alvi, Hassan
+Now convert this name:
+Sarah Ahmed
+AI Response:
+Ahmed, Sarah
+________________________________________
+Question 3: Few-Shot Prompting
+Prompt:
+Write a short product description in the same style as the examples below.
+Example 1:
+Product: Coffee Mug
+Description: A stylish mug perfect for enjoying your morning coffee.
+Example 2:
+Product: Notebook
+Description: A compact notebook ideal for writing notes and ideas anytime.
+Example 3:
+Product: Water Bottle
+Description: A durable bottle designed to keep your water fresh all day.
+Now write a description for:
+Product: Backpack
+AI Response:
+A comfortable backpack designed to carry your essentials safely wherever you go.
+________________________________________
+Question 4: System Prompting
+Prompt:
+You are an AI customer service assistant. Follow these rules:
+1.	Always be polite and respectful.
+2.	Provide clear and helpful answers.
+3.	Do not use offensive language.
+4.	If you don't know the answer, politely say you will check.
+5.	Use a friendly and professional tone when talking to customers.
+Customer Question: "My order has not arrived yet. What should I do?"
+AI Response:
+I'm sorry to hear that your order has not arrived yet. Please check your order tracking information first. If the problem continues, contact our support team with your order number so we can help you quickly.
+________________________________________
+Question 5: Role Prompting
+Prompt:
+Act as a professional doctor.
+A patient has fever, headache, and body pain for two days. What could be the possible reason and what should the patient do?
+AI Response:
+These symptoms may be caused by a viral infection such as flu. The patient should rest, drink plenty of fluids, and take fever medicine if necessary. If the fever lasts more than three days or symptoms become worse, the patient should visit a doctor for proper examination.
+________________________________________
+Question 6: Contextual Prompting
+Prompt:
+Context:
+A small bakery sells cakes, cookies, and bread. Recently, sales have decreased because many new bakeries opened nearby. The bakery has a small budget for marketing.
+Task:
+Based only on this information, suggest a simple plan to increase sales.
+AI Response:
+The bakery can increase sales by:
+1.	Promoting products on social media.
+2.	Offering small discounts or special deals.
+3.	Giving free samples to attract customers.
+4.	Creating a loyalty program for regular buyers.
+
